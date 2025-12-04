@@ -1,0 +1,2 @@
+source /home/mark/german_test/build/bootloader/gdbinit/symbols
+source /home/mark/german_test/build/bootloader/gdbinit/connect
